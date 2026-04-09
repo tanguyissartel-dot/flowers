@@ -1,0 +1,42 @@
+.content-col {
+    display: flex;
+    gap: 6rem;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.content-card-seasonal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.container.seasonal-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5rem;
+    margin-bottom: 5rem;
+}
+
+h2.title-left {
+    font-size: 1rem;
+    color: gray;
+}
+
+img.img-bigcard {
+    width: 50vh;
+}
+
+h3.title-card {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem;
+}
+
+h3.title-big-card {
+    font-size: 70px;
+}
+
+p.text-big-card {
+    font-size: 30px;
+}

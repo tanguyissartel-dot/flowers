@@ -1,0 +1,73 @@
+a.primary-btn {
+    background-color: #ffdd00;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    color:rgb(29, 16, 1) ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.primary-btn span {
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+    background-color: #2C2825;
+    border-radius: 50%;
+    margin-right: 4px;
+    
+}
+
+.primary-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.623);
+}
+
+a.secondary-btn {
+    background-color: #ffdd00;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    color:rgb(29, 16, 1) ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.secondary-btn span {
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+    background-color: #2C2825;
+    border-radius: 50%;
+    margin-right: 4px;
+    
+}
+
+.secondary-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.623);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 23rem;
+    margin: 1rem 0rem 1rem 1rem;
+    text-transform: uppercase;
+    font-family: Outfit, sans-serif;
+}
+
+.card:hover{
+    transform: scale(1.2)
+}
+
+.big-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 1rem 0 3rem 0;
+}
+
+.big-card:hover {
+    transform: scale(1.05);
+    background-color: rgb(206, 187, 209);
+}

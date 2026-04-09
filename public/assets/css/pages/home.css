@@ -1,0 +1,31 @@
+.content-picture-hoverflow {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    overflow: hidden;
+    gap: 1rem;
+}
+
+img.small-picture {
+    width: 10rem;
+}
+
+p.number {
+    font-size: 3rem;
+}
+
+.content-bloc h2{
+    font-size: 32px;
+}
+
+.container.image-breaker {
+    width: 90vh;
+}
+
+h1.title-content {
+    width: 40rem;
+}
+
+h2.title-text {
+    font-size: 60px;
+}

@@ -1,0 +1,26 @@
+header {
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+img.logo-header {
+    width: 20%;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+}
+
+a {
+    color: rgb(29, 16, 1);
+}
+
+.container-small.hero-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    margin-top: 5rem;
+}

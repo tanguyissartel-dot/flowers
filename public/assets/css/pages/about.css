@@ -1,0 +1,43 @@
+.content-top img{
+    width: 40vh;
+}
+
+.content-top {
+    display: flex;
+    flex-direction: row;
+}
+
+span.owner-info {
+    display: flex;
+    color: gray;
+}
+
+h2.title-section {
+    font-size: 20px;
+    color: gray;
+    width: 12%;
+}
+
+.content-owner {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+}
+
+h3.h3-about {
+    font-size: 47px;
+}
+
+.content-picture-about {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 2rem;
+}
+
+.content-description {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}

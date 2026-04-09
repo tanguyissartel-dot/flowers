@@ -1,0 +1,29 @@
+.content-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    background-image: url(/puclic/assets/images/image-footer.webp);
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    color: white;
+}
+
+h2.title-footer {
+    font-size: 25rem;
+}
+
+.content-text-botton {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 95%;
+    font-size: 5rem;
+}
+.content-text-botton a{
+    color: white;
+    
+}
